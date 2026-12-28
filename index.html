@@ -3,14 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">'
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header h1 {
+            margin: 0;
+        }
+        #searchInput {
+            padding: 5px;
+            font-size: 16px;
+        }
+        button {
+            padding: 5px 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        </style>
     <title>Movie Collection</title>'
 </head>
 <body>
-    PG-13 Movies:
-    <h1>Movie Collection</h1>
-    <h1><input id="searchInput" type="text" placeholder="Search movies...">
-    <button onclick="searchMovies()">Search</button></h1>
+    <header>
+        <a href="favorites.html">
+            <button id="favoritesBtn">❤️ Favorites</button>
+        </a>
+        <h2 id="welcome"></h2>
+        <input id="searchInput" type="text" placeholder="Search movies...">
+        <button onclick="searchMovies()">Search</button>
+        <button id="logout">Logout</button>
 
+    </header> 
 
     <div id="movie-container"></div>
 

@@ -1,3 +1,6 @@
+if(localStorage.getItem("loggedIn") !== "true"){
+    window.location.href = "login.html";
+}
 const movies = "a38759433da8160e11e7287ca0823446";
 
 const movieContainer = document.getElementById("movie-container");
@@ -73,3 +76,13 @@ function displayMovies(results) {
     });
 
 }
+document.getElementById("logout").addEventListener("click", () => {
+
+    localStorage.removeItem("loggedIn");
+
+    window.location.href = "login.html";
+
+});
+const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
+    document.getElementById("welcome").textContent =`Welcome, ${currentUser.username}!`;
