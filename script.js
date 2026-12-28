@@ -1,7 +1,7 @@
 const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
 if (localStorage.getItem("loggedIn") !== "true" || !currentUser) {
-    window.location.replace("login.html");
+    window.location.replace("Login.html");
     throw new Error("Not logged in");
 }
 
@@ -114,7 +114,7 @@ document.getElementById("logout").addEventListener("click", () => {
     localStorage.removeItem("loggedIn");
     localStorage.removeItem("currentUser");
 
-    window.location.href = "login.html";
+    window.location.href = "Login.html";
 });
 
 document.getElementById("welcome").textContent = `Welcome, ${currentUser.username}!`;
