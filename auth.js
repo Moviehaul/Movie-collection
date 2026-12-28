@@ -30,6 +30,6 @@ signupForm.addEventListener("submit", function (event) {
 
     alert("Account Created!");
 
-    window.location.href = "Login.html";
+    window.location.href = "login.html";
 
 });

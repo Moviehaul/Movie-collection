@@ -1,7 +1,7 @@
 const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
 if (localStorage.getItem("loggedIn") !== "true" || !currentUser) {
-    window.location.replace("Login.html");
+    window.location.replace("login.html");
     throw new Error("Not logged in");
 }
 
