@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="free-page">
+
+<div class="free-header">
+    <a href="index.html"><button>← Back to Movies</button></a>
+    <h1>🎬 Free Movies</h1>
+    <p>Classic films in the public domain. Watch them in full, free and legally.</p>
+</div>
+
+<div id="player-section" hidden>
+    <div class="player-wrapper">
+        <iframe id="player" allowfullscreen allow="fullscreen"></iframe>
+    </div>
+    <div class="player-info">
+        <h2 id="player-title"></h2>
+        <p id="player-overview"></p>
+        <a id="player-details" href="#">More details</a>
+    </div>
+</div>
+
+<div id="free-container"></div>
+
+<p class="attribution">Movies are streamed from the <a href="https://archive.org/details/feature_films" target="_blank" rel="noopener">Internet Archive</a>.</p>
+
+<script src="free-movies.js"></script>
+<script src="free.js"></script>
+
+</body>
+</html>

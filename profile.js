@@ -1,10 +1,8 @@
-<a href="profile.html">
-    <button>👤 Profile</button>
-</a>
 const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
 if (!currentUser) {
-    window.location.href = "login.html";
+    window.location.replace("login.html");
+    throw new Error("Not logged in");
 }
 
 document.getElementById("username").textContent = currentUser.username;

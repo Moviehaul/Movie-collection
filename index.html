@@ -2,14 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">'
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Collection</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        body {
-            background-color: #f0f0f0;
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-        }
         header {
             background-color: #333;
             color: white;
@@ -17,37 +13,40 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
         }
-        header h1 {
+        header h2 {
             margin: 0;
         }
         #searchInput {
             padding: 5px;
             font-size: 16px;
         }
-        button {
+        header button {
             padding: 5px 10px;
             font-size: 16px;
             cursor: pointer;
         }
-        </style>
-    <title>Movie Collection</title>'
+    </style>
 </head>
 <body>
     <header>
-        <a href="favorites.html">
-            <button id="favoritesBtn">❤️ Favorites</button>
-        </a>
+        <div>
+            <a href="favorites.html"><button id="favoritesBtn">❤️ Favorites</button></a>
+            <a href="free.html"><button id="freeMoviesBtn">🎬 Free Movies</button></a>
+            <a href="profile.html"><button id="profileBtn">👤 Profile</button></a>
+        </div>
         <h2 id="welcome"></h2>
-        <input id="searchInput" type="text" placeholder="Search movies...">
-        <button onclick="searchMovies()">Search</button>
+        <form id="searchForm">
+            <input id="searchInput" type="text" placeholder="Search movies...">
+            <button type="submit">Search</button>
+        </form>
         <button id="logout">Logout</button>
-
-    </header> 
+    </header>
 
     <div id="movie-container"></div>
 
     <script src="script.js"></script>
-
 </body>
 </html>
